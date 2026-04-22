@@ -1,0 +1,5 @@
+title=Immersive Rocket Strike
+author=codex
+description=Heavy guided missile strike with operator HUD, target lock and configurable warheads.
+script=main.lua
+version=0.1.0
